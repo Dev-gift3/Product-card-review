@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .parent-container{
+font-family: 'Courier New';
+margin-left: 100px;
+margin-top: 50px;
+    }
+
+.main-wrapper{
+  display: flex;
+}
+
+    img{
+      width: 200px;
+      height: 350px;
+      object-position: center;
+      object-fit: cover;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    color: white;
+    }
+
+
+
+            .card{
+        width: 260px;
+        height: 350px;
+        padding: 10px 30px ;
+        /* height: 300px; */
+        border: 2px solid black;
+        padding-top: 30px;
+          border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+            border: 2px solid whitesmoke;
+  
+
+
+
+    }
+
+
+
+    .card h1{
+      color: rgba(128, 128, 128, 0.808);
+      font-size: 14px;
+    }
+
+    .card h2{
+/* max-width: 200px; */
+    }
+
+    .card p{
+      color:  rgba(128, 128, 128, 0.808);
+      font-size: 17px;
+      /* max-width: 250px; */
+      /* text-align: justify; */
+    }
+
+
+    .text-wrap{
+      display: flex;
+      align-items: center;
+      gap: 25px ;
+      margin-top: 10px;
+    }
+     .text-wrap h1 {
+      color: rgba(14, 78, 14, 0.918);
+      font-size: 18px;
+    }
+
+    .text-wrap h4{
+      color: rgba(128, 128, 128, 0.808);
+      font-size: 12px;
+    }
+
+    button{
+display: flex;
+gap: 10px;
+align-items: center;
+width: 170px;
+height: 30px;
+color: white;
+background-color: rgba(14, 78, 14, 0.918) ;
+border: none;
+border-radius: 4px;
+margin-top : 10px;
+
+    }
+    button img{
+      width: 20px;
+      height: 20px;
+      object-fit: fill;
+      padding-left: 6px;
+      padding: 10px 10px;
+    }
+ @media (max-width:768px){
+
+.main-wrapper{
+  display: flex;
+  flex-direction: column;
+}
+    
+
+
+ img{
+      width: 370px;
+      height: 350px;
+      object-position: center;
+      object-fit: cover;
+    border-top-left-radius: 8px;
+    /* border-bottom-left-radius: 8px; */
+    }
+
+
+ .card h2{
+font-size: 30px;
+font-weight: 600;
+    }
+
+
+         .card{
+        width: 375px;
+        height: 350px;
+        padding: 10px 30px ;
+        /* height: 300px; */
+        border: 2px solid black;
+        padding-top: 30px;
+          border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+            border: 2px solid whitesmoke;
+
+ }
+
+ .text-wrap h1{
+  font-size: 28px;
+ }
+
+  button{
+    width: 250px;
+height: 40px;
+  }
+
+
+  /* .parent-container{
+font-family: 'Courier New';
+margin-left: 70px;
+/* margin-top: 100px; */
+margin-right: 200px;
+ } */
+
+  </style>
+</head>
+<body>
+
+<div class="parent-container">
+ <div class="main-wrapper">
+<img src="images/image-product-desktop.jpg" alt="">
+ <div class="card">
+ <h1> Perfume</h1>
+ <h2>  Gabrielle Essence Eau De Parfum</h2>
+ <p>
+  A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+  Perfumer-Creator for the House of CHANEL.
+ </p>
+  
+<div class="text-wrap">
+ <h1> $149.99</h1>
+ <h4>$169.99</h4>
+</div>
+  
+<button>
+<img src="images/icon-cart.svg" alt="" srcset="">
+Add to Cart
+</button>
+ </div>
+
+ </div>
+   
+</div>
+
+
+
+  
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+</html>
